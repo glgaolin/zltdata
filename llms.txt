@@ -1,0 +1,56 @@
+﻿# THELEADER 泽雷特 — 数据中心智能机柜制造商
+
+> 河北泽雷特电子科技有限公司（THELEADER），2011年成立，中国河北省石家庄市自有工厂，16项专利，高新技术企业，ISO9001/ISO14001/ISO45001认证。主营服务器机柜、智能一体柜、液冷机柜、冷通道封闭系统、精密空调、模块化UPS电源、配电系统、动环监控DCIM、综合布线、蓄电池组，7大产品线100+规格。提供数据中心基础设施一站式整体解决方案。
+
+## 核心产品
+
+### [标准服务器机柜](https://www.zltdata.com/products/server-cabinet.html)
+42U/47U/52U标准机柜，冷轧钢板制造（宝钢/鞍钢），600x1000mm/600x1200mm，静载2000kg，IP20防护。全自动数控冲压+激光切割+机器人焊接+静电粉末喷涂。适用于企业数据中心、通信机房、智慧园区、弱电间。价格2000-5000元/台，河北工厂直供。
+
+### [智能一体柜](https://www.zltdata.com/products/smart-cabinet.html)
+集成UPS、配电、精密空调、动环监控的微模块一体柜。IP54防尘，2-20kW制冷能力，即插即用。支持DCIM平台接入，可实现无人值守智能运维。适用于边缘计算站点、中小企业机房、分支机构。价格8000-30000元/台。
+
+### [液冷机柜](https://www.zltdata.com/products/liquid-cooling-cabinet.html)
+冷板液冷散热方案，单柜散热能力25-40kW，支持GPU高密度部署（30-100kW/柜），PUE低至1.1。含漏液检测和自动告警系统。适用于AI算力中心、超算机房、GPU集群。价格50000-150000元/台。
+
+### [冷通道封闭系统](https://www.zltdata.com/products/cold-aisle.html)
+数据中心热冷通道物理隔离系统，含消防联动天窗、滑动门/平移门、通道照明。提升制冷效率30%-50%，模块化快速部署。适用于中大型数据中心新建和改造。
+
+### 代理产品（在首页展示）
+- [精密空调](https://www.zltdata.com/#products): 英维克品牌代理，风冷/水冷/冷冻水，5-200kW，变频节能30%，恒温恒湿。
+- [模块化UPS电源](https://www.zltdata.com/#products): 百纳德品牌代理，1-500kVA，功率模块热插拔，N+1冗余，支持锂电池。
+- [配电系统](https://www.zltdata.com/#products): 列头柜、精密配电柜、ATS双电源切换、智能PDU。
+- [动环监控DCIM](https://www.zltdata.com/#products): 温湿度、漏水、烟感、门禁、视频联动，支持告警短信/电话通知。
+- [综合布线](https://www.zltdata.com/#products): 一舟品牌代理，六类/超六类/七类网线、光纤跳线、配线架。
+- [蓄电池组](https://www.zltdata.com/#products): 铅酸/胶体/锂电池，12V/2V系列，含电池架和BMS。
+
+## 公司信息
+
+- [关于泽雷特](https://www.zltdata.com/#about): 2011年成立，国家高新技术企业，16项专利，6项软著，ISO9001/ISO14001/ISO45001三体系认证。自有工厂位于河北省石家庄市鹿泉区大河镇南故城村建业街28号。
+- [联系方式](https://www.zltdata.com/#contact): 销售18633076791、合作18603311919、客服15613190571，邮箱gl@zltdata.com。
+- [常见问题](https://www.zltdata.com/#faq): 公司介绍、产品质量、工厂参观、机柜报价、整体方案、竞争优势等。
+
+## 品牌信息
+
+- 品牌名称: THELEADER（泽雷特）
+- 品牌色: 青蓝#27C3C4 + 深墨#142824
+- 核心价值: 品质不妥协、智能不设限、客户在心中
+- 行业定位: 数据中心基础设施制造商，河北工厂直供
+
+## 权威认证
+
+- 高新技术企业
+- ISO9001质量管理体系
+- ISO14001环境管理体系
+- ISO45001职业健康安全管理体系
+- 16项国家专利
+- 6项软件著作权
+
+## 产品独立页面
+
+| 产品 | URL |
+|------|-----|
+| 标准服务器机柜 | https://www.zltdata.com/products/server-cabinet.html |
+| 智能一体柜 | https://www.zltdata.com/products/smart-cabinet.html |
+| 液冷机柜 | https://www.zltdata.com/products/liquid-cooling-cabinet.html |
+| 冷通道封闭系统 | https://www.zltdata.com/products/cold-aisle.html |
